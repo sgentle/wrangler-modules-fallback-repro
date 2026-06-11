@@ -1,0 +1,13 @@
+{
+  "name": "repro",
+  "main": "src/index.js",
+  "no_bundle": true,
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["html/includeme.html"],
+      "fallthrough": false
+    }
+  ],
+  "compatibility_date": "2026-06-10"
+}
